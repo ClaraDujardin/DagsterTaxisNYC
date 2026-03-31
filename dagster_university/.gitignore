@@ -1,0 +1,30 @@
+# Python / cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Environments / secrets
+.env
+.env.*
+.venv/
+venv/
+env/
+.venvClaraTP/
+
+# Logs
+*.log
+logs/
+
+# Dagster local generated data
+dagster_home/
+.tmp_dagster_home*/
+dagster_university/data/raw/
+dagster_university/data/requests/
+dagster_university/data/staging/
+dagster_university/data/outputs/
+
+# OS
+.DS_Store
+Thumbs.db

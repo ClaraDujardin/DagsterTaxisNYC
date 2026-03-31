@@ -1,4 +1,4 @@
-# TP Note Clara - Analyse des Données de Taxis NYC avec Dagster
+# Analyse des Données de Taxis NYC avec Dagster
 
 Ce projet universitaire présente une implémentation complète d'un pipeline de données ETL (Extract, Transform, Load) utilisant Dagster pour analyser les données de trajets de taxis à New York City. Le projet démontre l'utilisation des Software-Defined Assets, des partitions temporelles, et des orchestrations automatisées.
 
